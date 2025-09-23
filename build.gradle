@@ -1,0 +1,36 @@
+
+import java.text.*
+
+
+println "Hello Worled"
+
+// using java
+
+System.out.println "printing  'Hello Worled' through java"
+
+SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'")
+sdf.setTimeZone(TimeZone.getTimeZone("UTC"))
+ 
+// the parentheses are name space prefix are optional
+System.out.println "Hello World now: " + sdf.format(new Date())
+
+
+// inline code example
+sayHelloWorld()
+
+void sayHelloWorld() {
+	println "Hello world!"
+}
+
+sayHelloWorld()
+
+// returns the output of last line of function
+
+
+int doubleIt(int i) {
+	println(i)
+	i * 3
+	def y = i
+}
+
+println "otuput of doubleIt = " + doubleIt(2)
